@@ -1990,5 +1990,59 @@
     "weight_kg": 7.703,
     "weight_lb": 16.982,
     "duration_seconds": 113
+  },
+  {
+    "timestamp": "2026-11-29T19:53:23+00:00",
+    "weight_kg": 7.719,
+    "weight_lb": 17.017,
+    "duration_seconds": 27
+  },
+  {
+    "timestamp": "2026-11-29T20:00:23+00:00",
+    "weight_kg": 7.693,
+    "weight_lb": 16.96,
+    "duration_seconds": 27
+  },
+  {
+    "timestamp": "2026-11-29T20:01:38+00:00",
+    "weight_kg": 7.621,
+    "weight_lb": 16.801,
+    "duration_seconds": 40
+  },
+  {
+    "timestamp": "2026-11-29T21:36:00+00:00",
+    "weight_kg": 7.554,
+    "weight_lb": 16.654,
+    "duration_seconds": 54
+  },
+  {
+    "timestamp": "2026-11-29T21:39:25+00:00",
+    "weight_kg": 6.5,
+    "weight_lb": 14.33,
+    "duration_seconds": 158
+  },
+  {
+    "timestamp": "2026-11-29T22:23:54+00:00",
+    "weight_kg": 7.663,
+    "weight_lb": 16.894,
+    "duration_seconds": 24
+  },
+  {
+    "timestamp": "2026-11-29T22:25:47+00:00",
+    "weight_kg": 7.636,
+    "weight_lb": 16.834,
+    "duration_seconds": 35
+  },
+  {
+    "timestamp": "2026-11-30T00:26:51+00:00",
+    "weight_kg": 7.592,
+    "weight_lb": 16.737,
+    "duration_seconds": 26
+  },
+  {
+    "timestamp": "2026-11-30T00:27:40+00:00",
+    "weight_kg": 2.521,
+    "weight_lb": 5.558,
+    "duration_seconds": 16
   }
 ]
