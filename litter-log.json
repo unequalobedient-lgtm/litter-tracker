@@ -2218,5 +2218,29 @@
     "weight_kg": 7.596,
     "weight_lb": 16.746,
     "duration_seconds": 29
+  },
+  {
+    "timestamp": "2026-12-01T13:57:37+00:00",
+    "weight_kg": 7.654,
+    "weight_lb": 16.874,
+    "duration_seconds": 18
+  },
+  {
+    "timestamp": "2026-12-01T14:00:47+00:00",
+    "weight_kg": 7.628,
+    "weight_lb": 16.817,
+    "duration_seconds": 22
+  },
+  {
+    "timestamp": "2026-12-01T14:05:48+00:00",
+    "weight_kg": 7.639,
+    "weight_lb": 16.841,
+    "duration_seconds": 20
+  },
+  {
+    "timestamp": "2026-12-01T14:16:35+00:00",
+    "weight_kg": 7.652,
+    "weight_lb": 16.87,
+    "duration_seconds": 27
   }
 ]
