@@ -2386,5 +2386,95 @@
     "weight_kg": 6.575,
     "weight_lb": 14.495,
     "duration_seconds": 89
+  },
+  {
+    "timestamp": "2026-12-02T08:21:18+00:00",
+    "weight_kg": 7.613,
+    "weight_lb": 16.784,
+    "duration_seconds": 30
+  },
+  {
+    "timestamp": "2026-12-02T08:32:45+00:00",
+    "weight_kg": 7.611,
+    "weight_lb": 16.779,
+    "duration_seconds": 32
+  },
+  {
+    "timestamp": "2026-12-02T08:47:44+00:00",
+    "weight_kg": 7.684,
+    "weight_lb": 16.94,
+    "duration_seconds": 19
+  },
+  {
+    "timestamp": "2026-12-02T08:58:37+00:00",
+    "weight_kg": 7.704,
+    "weight_lb": 16.984,
+    "duration_seconds": 21
+  },
+  {
+    "timestamp": "2026-12-02T09:04:41+00:00",
+    "weight_kg": 7.635,
+    "weight_lb": 16.832,
+    "duration_seconds": 44
+  },
+  {
+    "timestamp": "2026-12-02T09:16:07+00:00",
+    "weight_kg": 7.713,
+    "weight_lb": 17.004,
+    "duration_seconds": 18
+  },
+  {
+    "timestamp": "2026-12-02T09:27:39+00:00",
+    "weight_kg": 7.722,
+    "weight_lb": 17.024,
+    "duration_seconds": 20
+  },
+  {
+    "timestamp": "2026-12-02T09:57:09+00:00",
+    "weight_kg": 7.697,
+    "weight_lb": 16.969,
+    "duration_seconds": 18
+  },
+  {
+    "timestamp": "2026-12-02T10:22:44+00:00",
+    "weight_kg": 7.714,
+    "weight_lb": 17.006,
+    "duration_seconds": 42
+  },
+  {
+    "timestamp": "2026-12-02T10:51:40+00:00",
+    "weight_kg": 7.654,
+    "weight_lb": 16.874,
+    "duration_seconds": 36
+  },
+  {
+    "timestamp": "2026-12-02T10:53:33+00:00",
+    "weight_kg": 7.646,
+    "weight_lb": 16.857,
+    "duration_seconds": 69
+  },
+  {
+    "timestamp": "2026-12-02T11:54:48+00:00",
+    "weight_kg": 2.456,
+    "weight_lb": 5.415,
+    "duration_seconds": 98
+  },
+  {
+    "timestamp": "2026-12-02T12:18:13+00:00",
+    "weight_kg": 7.681,
+    "weight_lb": 16.934,
+    "duration_seconds": 36
+  },
+  {
+    "timestamp": "2026-12-02T13:25:08+00:00",
+    "weight_kg": 7.674,
+    "weight_lb": 16.918,
+    "duration_seconds": 27
+  },
+  {
+    "timestamp": "2026-12-02T13:45:36+00:00",
+    "weight_kg": 7.674,
+    "weight_lb": 16.918,
+    "duration_seconds": 33
   }
 ]
