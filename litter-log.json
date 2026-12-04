@@ -2596,5 +2596,17 @@
     "weight_kg": 7.549,
     "weight_lb": 16.643,
     "duration_seconds": 17
+  },
+  {
+    "timestamp": "2026-12-04T02:56:39+00:00",
+    "weight_kg": 3.761,
+    "weight_lb": 8.292,
+    "duration_seconds": 61
+  },
+  {
+    "timestamp": "2026-12-04T04:13:40+00:00",
+    "weight_kg": 2.939,
+    "weight_lb": 6.479,
+    "duration_seconds": 71
   }
 ]
