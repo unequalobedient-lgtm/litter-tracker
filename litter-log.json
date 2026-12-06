@@ -2716,5 +2716,107 @@
     "weight_kg": 6.574,
     "weight_lb": 14.493,
     "duration_seconds": 151
+  },
+  {
+    "timestamp": "2026-12-06T10:07:19+00:00",
+    "weight_kg": 7.556,
+    "weight_lb": 16.658,
+    "duration_seconds": 54
+  },
+  {
+    "timestamp": "2026-12-06T10:32:07+00:00",
+    "weight_kg": 7.558,
+    "weight_lb": 16.663,
+    "duration_seconds": 23
+  },
+  {
+    "timestamp": "2026-12-06T10:39:39+00:00",
+    "weight_kg": 7.537,
+    "weight_lb": 16.616,
+    "duration_seconds": 50
+  },
+  {
+    "timestamp": "2026-12-06T10:43:29+00:00",
+    "weight_kg": 7.514,
+    "weight_lb": 16.566,
+    "duration_seconds": 44
+  },
+  {
+    "timestamp": "2026-12-06T10:47:43+00:00",
+    "weight_kg": 7.561,
+    "weight_lb": 16.669,
+    "duration_seconds": 20
+  },
+  {
+    "timestamp": "2026-12-06T10:56:02+00:00",
+    "weight_kg": 7.585,
+    "weight_lb": 16.722,
+    "duration_seconds": 19
+  },
+  {
+    "timestamp": "2026-12-06T10:58:10+00:00",
+    "weight_kg": 7.6,
+    "weight_lb": 16.755,
+    "duration_seconds": 36
+  },
+  {
+    "timestamp": "2026-12-06T11:02:58+00:00",
+    "weight_kg": 7.544,
+    "weight_lb": 16.632,
+    "duration_seconds": 70
+  },
+  {
+    "timestamp": "2026-12-06T11:07:27+00:00",
+    "weight_kg": 7.533,
+    "weight_lb": 16.607,
+    "duration_seconds": 23
+  },
+  {
+    "timestamp": "2026-12-06T11:32:50+00:00",
+    "weight_kg": 7.561,
+    "weight_lb": 16.669,
+    "duration_seconds": 23
+  },
+  {
+    "timestamp": "2026-12-06T11:36:15+00:00",
+    "weight_kg": 7.519,
+    "weight_lb": 16.577,
+    "duration_seconds": 19
+  },
+  {
+    "timestamp": "2026-12-06T11:53:07+00:00",
+    "weight_kg": 7.547,
+    "weight_lb": 16.638,
+    "duration_seconds": 28
+  },
+  {
+    "timestamp": "2026-12-06T11:56:58+00:00",
+    "weight_kg": 7.557,
+    "weight_lb": 16.66,
+    "duration_seconds": 28
+  },
+  {
+    "timestamp": "2026-12-06T12:13:17+00:00",
+    "weight_kg": 7.532,
+    "weight_lb": 16.605,
+    "duration_seconds": 28
+  },
+  {
+    "timestamp": "2026-12-06T12:27:48+00:00",
+    "weight_kg": 7.505,
+    "weight_lb": 16.546,
+    "duration_seconds": 36
+  },
+  {
+    "timestamp": "2026-12-06T12:38:47+00:00",
+    "weight_kg": 7.548,
+    "weight_lb": 16.64,
+    "duration_seconds": 26
+  },
+  {
+    "timestamp": "2026-12-06T12:43:47+00:00",
+    "weight_kg": 7.518,
+    "weight_lb": 16.574,
+    "duration_seconds": 25
   }
 ]
