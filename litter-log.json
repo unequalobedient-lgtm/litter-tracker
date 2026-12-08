@@ -3004,5 +3004,41 @@
     "weight_kg": 7.162,
     "weight_lb": 15.79,
     "duration_seconds": 19
+  },
+  {
+    "timestamp": "2026-12-08T01:35:27+00:00",
+    "weight_kg": 7.059,
+    "weight_lb": 15.562,
+    "duration_seconds": 48
+  },
+  {
+    "timestamp": "2026-12-08T01:37:46+00:00",
+    "weight_kg": 5.872,
+    "weight_lb": 12.946,
+    "duration_seconds": 105
+  },
+  {
+    "timestamp": "2026-12-08T01:43:43+00:00",
+    "weight_kg": 5.868,
+    "weight_lb": 12.937,
+    "duration_seconds": 18
+  },
+  {
+    "timestamp": "2026-12-08T02:04:41+00:00",
+    "weight_kg": 7.546,
+    "weight_lb": 16.636,
+    "duration_seconds": 18
+  },
+  {
+    "timestamp": "2026-12-08T03:13:54+00:00",
+    "weight_kg": 7.51,
+    "weight_lb": 16.557,
+    "duration_seconds": 22
+  },
+  {
+    "timestamp": "2026-12-08T05:52:09+00:00",
+    "weight_kg": 7.589,
+    "weight_lb": 16.731,
+    "duration_seconds": 18
   }
 ]
